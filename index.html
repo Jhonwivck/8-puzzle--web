@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+<h1>8 Puzzle Solver (A*)</h1>
+
+<div class="grid" id="grid"></div>
+
+<div class="buttons">
+    <button onclick="solve('manhattan')">Solve (Manhattan)</button>
+    <button onclick="solve('misplaced')">Solve (Misplaced)</button>
+    <button onclick="shuffle()">Shuffle</button>
+</div>
+
+<h3>Solution Steps</h3>
+<div id="steps"></div>
+
+<p id="output"></p>
+
+<script src="script.js"></script>
+    
+</body>
+</html>
